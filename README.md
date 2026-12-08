@@ -41,7 +41,7 @@ Arrow shortcuts are inactive while the popover is open, inside editable/form con
 
 ## Development and verification
 
-Load `manifest.json` as a temporary add-on using Firefox's `about:debugging`. The extension targets Firefox 125 or newer and uses a native modal dialog for settings. No build step or runtime dependency is needed.
+Load `manifest.json` as a temporary add-on using Firefox's `about:debugging`. The extension uses Manifest V3, targets Firefox 140 or newer, and uses a native modal dialog for settings. No build step or runtime dependency is needed.
 
 Run the parser, matching, validation, and settings recovery tests with Node.js:
 
